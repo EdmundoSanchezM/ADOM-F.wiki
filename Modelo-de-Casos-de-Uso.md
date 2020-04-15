@@ -215,3 +215,14 @@ El sistema tiene la intención de ser abierto y no tiene fines de administració
 **Alternativa A: Surge un error en la creación del PDF**
 
 2. El sistema muestra el mensaje &quot;Se generó un error en la creación del archivo PDF&quot;
+## Diseño de Interfaz de Usuario
+
+### UI01 Pantalla inicial
+### UI02 Preferencias de Esquema de Mayor
+### UI03 Pantalla de cuentas
+### UI04 Preferencias de cuenta de Balance.
+### UI05A Detalle de cuenta agregando un movimiento.
+### UI05 Detalle de cuenta
+### UIA1 Balanza de Comprobación
+###  UIA2 Estado de Resultados
+### UI03 Balance General
