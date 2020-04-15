@@ -8,3 +8,6 @@
 ## Requerimientos no funcionales
 **RNF01** - El sistema se puede usar mediante navegadores web.  
 **RNF02** - El sistema es accesible mediante Internet.  
+| Identificador | Especificación |                                          Métrica                                          |
+|:-------------:|:--------------:|:-----------------------------------------------------------------------------------------:|
+|     RNF03     |    Intuitivo   | El usuario debe de poder completar un ejercicio (véase el anexo A) en menos de 15 minutos |
