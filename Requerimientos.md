@@ -11,3 +11,7 @@
 | Identificador | Especificación |                                          Métrica                                          |
 |:-------------:|:--------------:|:-----------------------------------------------------------------------------------------:|
 |     RNF03     |    Intuitivo   | El usuario debe de poder completar un ejercicio (véase el anexo A) en menos de 15 minutos |
+
+## Restricciones
+* Para poder crear los estados financieros, el sistema verifica si el esquema de mayor está completo.
+* Las cifras deberán ser menores o iguales a 100 millones (108).
