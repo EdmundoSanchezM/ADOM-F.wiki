@@ -1,0 +1,1 @@
+Herramienta para mostrar los estados financieros de Balance General, Balanza de Comprobación y Estado de Resultados, así como las cuentas de activo, pasivo, capital y de resultados con el método de inventarios perpetuos o el método analítico mediante el ingreso de los movimientos de una empresa.
