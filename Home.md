@@ -10,5 +10,6 @@ Indice:
 [Modelo de Casos de Uso](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Modelo-de-Casos-de-Uso)  
 [Diagrama de Contexto de Sistema](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Diagrama-de-Contexto-de-Sistema)  
 [Diagramas de Caso de Uso](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Diagramas-de-Caso-de-Uso)  
-[Modelo de Procesos de Desarrollo](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Modelo-de-Procesos-de-Desarrollo)  
+[Modelo de Procesos de Desarrollo](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Modelo-de-Procesos-de-Desarrollo)
+[Validación del Diagrama de Clases](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Validaci%C3%B3n-del-diagrama-de-clases)
 [Herramientas de Software](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Herramientas-de-Software)  
