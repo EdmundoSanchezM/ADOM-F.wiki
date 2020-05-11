@@ -13,5 +13,5 @@ Indice:
 [Modelo de Procesos de Desarrollo](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Modelo-de-Procesos-de-Desarrollo)  
 [Validación del Diagrama de Clases](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Validaci%C3%B3n-del-diagrama-de-clases)  
 [Análisis de Robustez](https://github.com/EdmundoSanchezM/ADOM-F/wiki/An%C3%A1lisis-de-Robustez)  
-[Ejemplo de equivalencia semántica de diagramas]https://github.com/EdmundoSanchezM/ADOM-F/wiki/Ejemplo-de-equivalencia-sem%C3%A1ntica-de-diagramas)  
+[Ejemplo de equivalencia semántica de diagramas](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Ejemplo-de-equivalencia-sem%C3%A1ntica-de-diagramas)  
 [Herramientas de Software](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Herramientas-de-Software)   
