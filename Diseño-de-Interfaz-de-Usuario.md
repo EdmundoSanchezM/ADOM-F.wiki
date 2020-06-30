@@ -1,7 +1,7 @@
 ### UI01 Pantalla inicial
-![UI01](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/UI01.PNG)
+![UI01](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/UI01.png)
 ### UI02 Preferencias de Esquema de Mayor
-![UI02](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/UI02.PNG)
+![UI02](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/UI02.png)
 ### UI03 Pantalla de cuentas
 ![UI03](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/UI03.PNG)
 ### UI04 Preferencias de cuenta de Balance.
