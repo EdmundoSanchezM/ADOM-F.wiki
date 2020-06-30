@@ -15,4 +15,5 @@ Indice:
 [Máquinas de Estados](https://github.com/EdmundoSanchezM/ADOM-F/wiki/M%C3%A1quinas-de-Estados)  
 [Herramientas de Software](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Herramientas-de-Software)  
 [Modelo de Datos](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Modelo-de-Datos)  
-[Diagrama de Despliegue](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Diagrama-de-despliegue)
+[Diagrama de Despliegue](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Diagrama-de-despliegue)  
+[Diagrama de Componentes](https://github.com/EdmundoSanchezM/ADOM-F/wiki/Diagrama-de-Componentes)
