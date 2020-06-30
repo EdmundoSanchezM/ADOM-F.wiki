@@ -1,3 +1,7 @@
+## Diagrama de Contexto del Sistema
+
+![DCS](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/DiagramaContextoSistema.PNG)
+
 ## Definición de Actores
 
 El sistema tiene la intención de ser abierto y no tiene fines de administración, de manera ideal, el único actor que existe es **Alumno (para fines prácticos se le llama Usuario)**, aunque el sistema no valida la identidad de los usuarios, todas las métricas serán evaluadas sólo con los alumnos inscritos en la Unidad de Aprendizaje: Administración Financiera, con la Maestra Mendoza Macias Elba.
@@ -25,6 +29,8 @@ El sistema tiene la intención de ser abierto y no tiene fines de administració
 
 **Extensiones** : Ninguna
 
+![CU1](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CU1.PNG)
+
 ### Crear cuenta de balance
 
 **Identificador** : CU02
@@ -48,6 +54,8 @@ El sistema tiene la intención de ser abierto y no tiene fines de administració
 
 **Extensiones** : Ninguna.
 
+![CU2](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CU2.PNG)
+
 ### Ver detalle de cuenta
 
 **Identificador** : CU03
@@ -66,6 +74,8 @@ El sistema tiene la intención de ser abierto y no tiene fines de administració
 2. El sistema despliega la UI05 Detalle de cuenta.
 
 **Extensiones** : Ninguna.
+
+![CU3](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CU3.PNG)
 
 ### Registrar movimiento
 
@@ -109,6 +119,8 @@ El sistema tiene la intención de ser abierto y no tiene fines de administració
 
 7. El sistema regresa a la UI05 Detalle de cuenta.
 
+![CU4](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CU4.PNG)
+
 ### Eliminar Movimiento
 
 **Identificador** : CU05
@@ -140,6 +152,8 @@ El sistema tiene la intención de ser abierto y no tiene fines de administració
 5. El usuario presiona el botón &quot;Aceptar&quot;.
 
 6. El sistema regresa a la UI05 Detalle de cuenta.
+
+![CU5](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CU5.PNG)
 
 ### Eliminar Cuenta
 
@@ -173,6 +187,8 @@ El sistema tiene la intención de ser abierto y no tiene fines de administració
 
 6. El sistema regresa a la UI05A Detalle de cuenta.
 
+![CU6](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CU6.PNG)
+
 ### Mostrar Estado Financiero
 
 **Identificador** : CU07
@@ -191,6 +207,8 @@ El sistema tiene la intención de ser abierto y no tiene fines de administració
 2. El sistema despliega la pantalla correspondiente: UIA1 Balanza de Comprobación, UIA2 Estado de Resultados o UI03 Balance General.
 
 **Extensiones** : Ninguna.
+
+![CU7](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CU7.PNG)
 
 ### Crear PDF
 
@@ -215,6 +233,9 @@ El sistema tiene la intención de ser abierto y no tiene fines de administració
 **Alternativa A: Surge un error en la creación del PDF**
 
 2. El sistema muestra el mensaje &quot;Se generó un error en la creación del archivo PDF&quot;
+
+![CU8](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CU8.PNG)
+
 ## Diseño de Interfaz de Usuario
 
 ### UI01 Pantalla inicial
