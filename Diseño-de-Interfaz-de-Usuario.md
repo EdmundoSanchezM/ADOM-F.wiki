@@ -6,8 +6,6 @@
 ![UI03](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/UI03.PNG)
 ### UI04 Preferencias de cuenta de Balance.
 ![UI04](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/UI04.PNG)
-### UI05A Detalle de cuenta agregando un movimiento.
-![UI05A](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/UI05A.PNG)
 ### UI05 Detalle de cuenta
 ![UI05](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/UI05.PNG)
 ### UIA1 Balanza de Comprobación
