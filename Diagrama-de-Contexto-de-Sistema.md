@@ -1,1 +1,0 @@
-![Diagrama de Contexto de Sistema](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/DiagramaContextoSistema.PNG)
