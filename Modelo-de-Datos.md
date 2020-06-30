@@ -1,0 +1,1 @@
+Dado que nuestro sistema no mantiene registros de consultas previas, una base de datos resulta no indispensable para el software, por lo que se decidió omitir. Es importante aclarar que no se cierra a la posibilidad de mantener el software en un plazo futuro, en cuyo caso, una base de datos, sin duda, será necesaria
