@@ -18,9 +18,9 @@
 # Tarjetas CRC
 ## Cuenta
 ![CRC-Cuenta](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CRC-Cuenta.png)
-## Cuenta
+## Esquema
 ![CRC-Esquema](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CRC-Esquema.png)
-## Cuenta
+## Estado
 ![CRC-Estados](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CRC-Estados.png)
 
 # Diagrama de Clases
