@@ -17,11 +17,11 @@
 
 # Tarjetas CRC
 ## Cuenta
-![CRC-Cuenta](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CRC-Cuenta.PNG)
+![CRC-Cuenta](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CRC-Cuenta.jpg)
 ## Cuenta
-![CRC-Esquema](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CRC-Esquema.PNG)
+![CRC-Esquema](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CRC-Esquema.jpg)
 ## Cuenta
-![CRC-Estados](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CRC-Estados.PNG)
+![CRC-Estados](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CRC-Estados.jpg)
 
 # Diagrama de Clases
-![Diagrama-Clases](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/DClases.PNG)
+![Diagrama-Clases](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/DClases.jpg)
