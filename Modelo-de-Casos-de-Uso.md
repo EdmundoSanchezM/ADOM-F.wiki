@@ -210,7 +210,7 @@ El sistema tiene la intención de ser abierto y no tiene fines de administració
 
 ![CU7](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/CU7.PNG)
 
-### Crear PDF
+### Descargar PDF
 
 **Identificador** : CU08
 
