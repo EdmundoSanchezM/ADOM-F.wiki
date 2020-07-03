@@ -1,1 +1,1 @@
-\[diagrama de componentes\]
+![Diagrama de Componentes](https://raw.githubusercontent.com/EdmundoSanchezM/ADOM-F/master/Wiki/assets/DComponentes.jpg)
